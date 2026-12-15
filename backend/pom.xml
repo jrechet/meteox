@@ -17,8 +17,8 @@
     <quarkus.platform.artifact-id>quarkus-bom</quarkus.platform.artifact-id>
     <quarkus.platform.version>3.40.2</quarkus.platform.version>
     <quarkus-jdbc-sqlite.version>3.0.11</quarkus-jdbc-sqlite.version>
-    <wiremock.version>3.13.2</wiremock.version>
-    <surefire-plugin.version>3.6.1</surefire-plugin.version>
+    <wiremock.version>3.13.3</wiremock.version>
+    <surefire-plugin.version>3.7.0</surefire-plugin.version>
   </properties>
 
   <dependencyManagement>
